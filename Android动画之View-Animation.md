@@ -1,7 +1,6 @@
-Android动画可以分为两种，View Animation（视图动画）和Property Animation（属性动画），本文主要讲的是对View Animation的了解和使用。
+为了给应用实现一些酷炫的效果，我们经常需要用到动画，Android动画可以分为两种，View Animation（视图动画）和Property Animation（属性动画），本文主要讲的是对View Animation的了解和使用。
 
 
-#View Animation
 View Animation包括两种，补间动画（Tween Animation）和帧(Frame Animation)动画。
 
 #Tween Animation
@@ -19,8 +18,8 @@ Tween Animation有以下四种属性
 ---- | ---- |  ---- | ----
  平移动画    |   translate   | TranslateAnimation | 移动View
  缩放动画    |   scale   | ScaleAnimation | 放大或缩小View
- 旋转动画    |  rotate   | RotateAnimation | 旋转ViewView
- 透明度动画    |  alpha   | TranslateAnimation | 改变View的透明度
+ 旋转动画    |  rotate   | RotateAnimation | 旋转View
+ 透明度动画    |  alpha   | AlphaAnimation | 改变View的透明度
 
 使用Tween Animation的两种方式
 - 通过创建动态的Xml文件，路径为res/anim/filename.xml,
@@ -184,7 +183,7 @@ LayoutAnimation作用于ViewGroup，为ViewGroup指定一个动画，当子元�
 这里我们介绍animlayout的几个属性
 
     **android:delay**
-    表示子元素开始动画的时间延迟，比如子元素入场动画的时间周期为300ms,那么0.5表示每个
+    表示子元素开始动画的时间延迟，比如子元素入场动画的时间周期为300ms,那么0.5表示每个元素都要延迟150ms才能播放入场动画。比如第一个元素延迟150ms，第二个延迟300ms,以此类推。
 
     **android:animationOrder**
     表示子元素动画的顺序，有三种选项：normal、reverse和random，分别代表子元素出场按顺序显示、逆向显示和随机显示。
